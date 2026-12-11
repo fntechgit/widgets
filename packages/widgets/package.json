@@ -107,7 +107,7 @@
     "redux": "^4.2.1",
     "redux-persist": "^5.10.0",
     "redux-thunk": "^2.4.2",
-    "schedule-filter-widget": "3.0.8",
+    "schedule-filter-widget": "3.0.9",
     "spark-md5": "^3.0.2",
     "speakers-widget": "4.0.2",
     "summit-registration-lite": "7.0.11",

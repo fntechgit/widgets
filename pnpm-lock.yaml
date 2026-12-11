@@ -369,8 +369,8 @@ importers:
         specifier: ^2.4.2
         version: 2.4.2(redux@4.2.1)
       schedule-filter-widget:
-        specifier: 3.0.8
-        version: 3.0.8(ad334a5faae842d388c0c1b64b40ad54)
+        specifier: 3.0.9
+        version: 3.0.9(ad334a5faae842d388c0c1b64b40ad54)
       spark-md5:
         specifier: ^3.0.2
         version: 3.0.2
@@ -3876,8 +3876,8 @@ packages:
     resolution: {integrity: sha512-xAg7SOnEhrm5zI3puOOKyy1OMcMlIJZYNJY7xLBwSze0UjhPLnWfj2GF2EpT0jmzaJKIWKHLsaSSajf35bcYnA==}
     engines: {node: '>=v12.22.7'}
 
-  schedule-filter-widget@3.0.8:
-    resolution: {integrity: sha512-6u+REyLVWDnjaLr8UO8raF7TAFr3D3u9+BfEmgGAcSt9t0/+Z7TuBOtOIPBIjnnmsqhWfnpe7Y9HdmFVu24YSQ==}
+  schedule-filter-widget@3.0.9:
+    resolution: {integrity: sha512-OXl+A8YjsyakrE0ydmBNaiYp6Pd7k+uYQ3x4GGd9IqiS809ZUnpJoDT4qadJELfi1wyXLQRZrUtyCsiF8RL2vg==}
     peerDependencies:
       awesome-bootstrap-checkbox: ^1.0.1
       browser-tabs-lock: ^1.2.15
@@ -8962,7 +8962,7 @@ snapshots:
     dependencies:
       xmlchars: 2.2.0
 
-  schedule-filter-widget@3.0.8(ad334a5faae842d388c0c1b64b40ad54):
+  schedule-filter-widget@3.0.9(ad334a5faae842d388c0c1b64b40ad54):
     dependencies:
       awesome-bootstrap-checkbox: 2.0.1
       browser-tabs-lock: 1.3.0
